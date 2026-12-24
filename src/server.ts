@@ -1,3 +1,93 @@
+import dotenv from "dotenv";
+dotenv.config();
+
+import mongoose from "mongoose";
+
+mongoose.connect(process.env.MONGO_URL as string, {})
+    .then((data) => {
+        console.log("MONGOdb yaxshi ishladi");
+        const PORT = process.env.PORT ?? 3003;
+    })
+    .catch((err) => {
+        console.log("erron on connection", err);
+    })
+
+
+
+
+
+
+//console.log("PORT:", process.env.MONGO_URL)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*import dotenv from "dotenv";
+dotenv.config();
+
+console.log("PORT:", process.env.PORT); */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // Architectural pattern: MVC, Dependency Injection, MVP
 
 // Design pattern: Middleware, Decorator
