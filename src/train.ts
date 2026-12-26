@@ -1,5 +1,26 @@
+///////// MIT TASK N
 
-///////// MIT TASK M
+function palindromeCheck(text: string): boolean {
+    const reversedText = text.split("").reverse().join("");
+    return text === reversedText;
+
+}
+
+console.log(palindromeCheck("non"));
+console.log(palindromeCheck("flowers"));
+
+
+
+
+
+
+
+
+
+
+
+
+/*   ///////// MIT TASK M
 
 function getSquareNumbers(numbers: number[]) {
     const result = [];
@@ -14,7 +35,7 @@ function getSquareNumbers(numbers: number[]) {
 }
 
 console.log(getSquareNumbers([5, 10, 8]));
-
+*/
 
 
 
