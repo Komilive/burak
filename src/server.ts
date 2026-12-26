@@ -27,24 +27,6 @@ mongoose.connect(process.env.MONGO_URL as string, {})
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /*import dotenv from "dotenv";
 dotenv.config();
 
