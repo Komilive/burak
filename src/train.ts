@@ -12,7 +12,7 @@ function calculateSumOfNumbers(values: unknown[]): number {
     return sum;
 
 }
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 30]));
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
 
 
 
