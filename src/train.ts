@@ -1,3 +1,31 @@
+//// MIT TASK O
+
+function calculateSumOfNumbers(values: unknown[]): number {
+    let sum = 0;
+    for (const value of values) {
+
+        if (typeof value === "number") {
+            sum += value;
+        }
+
+    }
+    return sum;
+
+}
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 30]));
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*- Project-Standards:
 - Logging standards
 - Naming standards:
