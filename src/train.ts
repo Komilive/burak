@@ -7,7 +7,7 @@ function palindromeCheck(text: string): boolean {
 }
 
 console.log(palindromeCheck("non"));
-console.log(palindromeCheck("flowers"));
+console.log(palindromeCheck("choy"));
 
 
 
