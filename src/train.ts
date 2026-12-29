@@ -1,3 +1,19 @@
+/*- Project-Standards:
+- Logging standards
+- Naming standards:
+    function, method, variable => CAMEL
+    class => PASCAL
+    folder => KEBAB
+    CSS => SNAKE
+- Error handling
+
+*/
+
+
+
+
+/*
+
 ///////// MIT TASK N
 
 function palindromeCheck(text: string): boolean {
@@ -8,6 +24,8 @@ function palindromeCheck(text: string): boolean {
 
 console.log(palindromeCheck("non"));
 console.log(palindromeCheck("choy"));
+
+*/
 
 
 
