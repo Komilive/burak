@@ -1,5 +1,6 @@
 import mongoose, { Schema } from "mongoose";
 import { memberStatus, MemberType } from "../libs/enums/member.enum";
+import type { Member } from "../libs/types/member";
 // Schema first & Code first
 
 const memberSchema = new Schema({
@@ -57,4 +58,4 @@ const memberSchema = new Schema({
     { timestamps: true }  // updateAt, createAt
 );
 
-export default mongoose.model("Member", memberSchema);
+export default mongoose.model<Member>("Member", memberSchema);
