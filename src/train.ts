@@ -1,4 +1,33 @@
-//// MIT TASK O
+////// MIT TASK P
+
+
+function objectToArray(obj: Record<string, unknown>):
+    [string, unknown][] {
+    return Object.entries(obj);
+}
+
+console.log(objectToArray({ a: 10, b: 20 }));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*  //// MIT TASK O
 
 function calculateSumOfNumbers(values: unknown[]): number {
     let sum = 0;
@@ -13,7 +42,7 @@ function calculateSumOfNumbers(values: unknown[]): number {
 
 }
 console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
-
+*/
 
 
 
