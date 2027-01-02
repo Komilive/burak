@@ -1,4 +1,24 @@
-////// MIT TASK P
+//// MIT TASK Q
+
+function hasProperty(
+    obj: Record<string, unknown>,
+    property: string
+): boolean {
+    return Object.prototype.hasOwnProperty.call(obj, property);
+}
+
+console.log(hasProperty({ name: "BMW" }, "name"));
+console.log(hasProperty({ name: "BMW" }, "stage"));
+
+
+
+
+
+
+
+
+
+/*  ////// MIT TASK P
 
 
 function objectToArray(obj: Record<string, unknown>):
@@ -7,6 +27,8 @@ function objectToArray(obj: Record<string, unknown>):
 }
 
 console.log(objectToArray({ a: 10, b: 20 }));
+
+*/
 
 
 
